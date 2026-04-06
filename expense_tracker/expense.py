@@ -4,4 +4,4 @@ class Expense:
         self.category = category
 
     def display(self):
-        print(self.amount, "-", self.category)
+        print(f"Amount: {self.amount} | Category: {self.category}")
